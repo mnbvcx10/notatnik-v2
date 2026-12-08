@@ -28,7 +28,7 @@ K3. Kiedy zapiszę notatkę o tytule „Żółć”, to tytuł zapisuje się bez
 
 K4. Kiedy zamknę program, uruchomię go ponownie i zliczę wpisy w pliku oraz pozycje na liście, to obie liczby są takie same. Sprawdzenie: policzyć nagłówki `##` w pliku i pozycje na liście.
 
-K5. Kiedy tytuł notatki jest pusty, to zapis jest niedostępny i istniejący plik notatek nie ulega zmianie. Sprawdzenie: spróbować rozpocząć zapis i porównać datę modyfikacji pliku.
+K5. Kiedy tytuł notatki jest pusty, to przycisk zapisu jest nieaktywny i istniejący plik notatek nie ulega zmianie. Sprawdzenie: kliknąć pole tytułu, usunąć z niego treść, sprawdzić stan przycisku i porównać datę modyfikacji pliku.
 
 K6. Kiedy plik z notatkami nie istnieje, to program uruchamia się z pustą listą i nie tworzy pliku przed pierwszym zapisem. Sprawdzenie: usunąć plik notatek, uruchomić program i obserwować listę oraz stan pliku przed i po pierwszym zapisie.
 
