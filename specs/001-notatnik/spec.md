@@ -20,7 +20,7 @@ Dla osoby, która zapisuje kilka notatek dziennie po polsku na jednym komputerze
 - Nie wymaga internetu ani serwera.
 
 ## Kryteria akceptacji
-K1. Kiedy zapiszę notatkę o tytule „Zakupy” i treści „mleko”, to notatka zostaje dopisana do pliku użytkownika jako nowy wpis zgodny z formatem Markdown, z datą i godziną, a wpis „mleko” znajduje się bezpośrednio pod nagłówkiem. Sprawdzenie: otworzyć plik notatek w edytorze i porównać nagłówek oraz treść.
+K1. Kiedy zapiszę notatkę o tytule „Zakupy” i treści „mleko”, to notatka trafia do pliku `notatki.md` jako wpis `## RRRR-MM-DD HH:MM - Zakupy` z linią `mleko` bezpośrednio pod nagłówkiem. Format i kolejność wynikają z decyzji 0001. Sprawdzenie: otworzyć plik notatek w edytorze i porównać nagłówek oraz treść.
 
 K2. Kiedy zapiszę pięć notatek, to plik zawiera pięć nagłówków wpisów i pierwszy nagłówek od góry opisuje najbardziej późno zapisaną notatkę. Sprawdzenie: policzyć nagłówki zaczynające się od `##` i porównać kolejność z czasem zapisu.
 
@@ -36,4 +36,3 @@ K7. Kiedy uruchomię polecenie budowania projektu, to budowanie kończy się bez
 
 ## Do ustalenia
 - [DO USTALENIA] Co powinno się stać, gdy plik notatek jest jednocześnie otwarty i zablokowany do zapisu przez inną aplikację?
-- [DO USTALENIA] Jak dokładnie ma wyglądać nagłówek daty i godziny wpisu w pliku, jeśli nie ustala tego osobna decyzja projektowa?

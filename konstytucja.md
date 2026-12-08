@@ -1,10 +1,9 @@
-# Konstytucja — Notatnik v2
+# Notatnik - konstytucja
 
-## Zasady projektu
-
-1. Program jest prostą aplikacją działającą na jednym komputerze.
-2. Dane zapisuje jako zwykły plik tekstowy w formacie Markdown.
-3. Program nie korzysta z sieci ani usług zewnętrznych.
-4. Notatki są zapisywane bez utraty polskich znaków.
-5. Projekt nie powinien dodawać bibliotek poza tym, co daje szablon aplikacji.
-6. Każda nowa funkcja musi mieć obserwowalne kryterium akceptacji.
+1. Notatnik zapisuje krótkie notatki dla jednej osoby na jednym komputerze.
+2. Notatki są zapisane jako zwykły tekst, który można otworzyć i poprawić w każdym edytorze.
+3. Program nigdy nie wysyła danych poza komputer użytkownika.
+4. Interfejs jest po polsku i poprawnie wyświetla polskie znaki.
+5. Dane są zapisane w kodowaniu UTF-8.
+6. Projekt nie używa dodatkowych bibliotek poza tym, co daje szablon programu.
+7. Specyfikacja żadnej funkcji nie może zaprzeczyć tym punktom. Zmiana konstytucji wymaga osobnej, zapisanej decyzji.
